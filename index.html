@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A considered directory of the best AI tools for modern teams." />
+    <title>Commonroom | AI tools, chosen well</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Commonroom home"><span class="brand-mark">✳</span><span>commonroom</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#discover">Discover</a>
+        <a href="#collections">Collections</a>
+        <a href="#submit">Submit a tool</a>
+      </nav>
+      <div class="header-actions"><button class="text-button" id="savedNav">Saved <span id="savedCount">0</span></button><button class="avatar" aria-label="Account">AR</button></div>
+    </header>
+
+    <main id="top">
+      <section class="hero" id="discover">
+        <div class="hero-copy">
+          <p class="eyebrow">THE HUMAN-EDITED AI DIRECTORY <span></span></p>
+          <h1>Find the <em>right</em><br />AI for the work.</h1>
+          <p class="hero-intro">A clear-eyed collection of remarkable tools, honest reviews, and pricing that makes sense.</p>
+          <div class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Search tools, jobs, or categories" /><kbd>/</kbd></div>
+          <div class="hero-stats"><div><strong>1,240+</strong><span>tools reviewed</span></div><div><strong>4.8/5</strong><span>average rating</span></div><div><strong>Weekly</strong><span>new discoveries</span></div></div>
+        </div>
+        <div class="hero-art"><div class="art-label">TODAY'S SIGNAL <span>↗</span></div><img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1200&q=85" alt="Colorful creative desk with design tools" /><div class="art-caption"><span>01 / 04</span><strong>Tools that give<br /><i>ideas somewhere to go.</i></strong></div></div>
+      </section>
+
+      <section class="directory" id="collections">
+        <div class="section-head"><div><p class="eyebrow">BROWSE THE DIRECTORY</p><h2>Useful, not just shiny.</h2></div><button class="sort-button" id="sortButton">Sort: Featured <span>⌄</span></button></div>
+        <div class="category-row" id="categoryRow"><button class="category active" data-category="All">All tools <span>1240</span></button><button class="category" data-category="Writing">Writing <span>248</span></button><button class="category" data-category="Design">Design <span>184</span></button><button class="category" data-category="Research">Research <span>139</span></button><button class="category" data-category="Video">Video <span>96</span></button><button class="category" data-category="Marketing">Marketing <span>152</span></button><button class="category" data-category="Productivity">Productivity <span>221</span></button></div>
+        <div class="tool-grid" id="toolGrid"></div>
+        <div class="empty-state" id="emptyState" hidden>No tools found. Try a different search.</div>
+        <button class="load-more" id="loadMore">Load more discoveries <span>↓</span></button>
+      </section>
+
+      <section class="quote-band"><p>“The best AI tool is the one that<br /><em>makes your own thinking sharper.</em>”</p><span>— COMMONROOM EDITORIAL NOTE 04</span></section>
+      <section class="submit-section" id="submit"><div><p class="eyebrow">MADE SOMETHING GOOD?</p><h2>Put it in the<br /><em>common room.</em></h2></div><div class="submit-copy"><p>We’re always looking for thoughtful tools built by people who care about the details.</p><button class="outline-button">Submit a tool <span>↗</span></button></div></section>
+    </main>
+    <aside class="drawer" id="drawer" aria-hidden="true"><button class="close-button" id="closeDrawer" aria-label="Close details">×</button><div id="drawerContent"></div></aside><div class="backdrop" id="backdrop"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
